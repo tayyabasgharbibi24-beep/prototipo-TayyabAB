@@ -1,0 +1,2 @@
+velocidad_farera = 5
+salto_doble = false
